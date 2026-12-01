@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<path class="spar-glod" pathLength="1" d="M-40 860C3.3 843.3 143.3 770 220 760C296.7 750 356.7 820 420 800C483.3 780 576.7 695 600 640C623.3 585 533.3 513.3 560 470C586.7 426.7 690 381.7 760 380C830 378.3 920 468.3 980 460C1040 451.7 1103.3 375 1120 330C1136.7 285 1050 225 1080 190C1110 155 1206.7 123.3 1300 120C1393.3 116.7 1583.3 161.7 1640 170" fill="none" stroke="#FF8A3D" stroke-opacity=".25" stroke-width="18" stroke-linecap="round"/>
+<path class="spar-linje" pathLength="1" d="M-40 860C3.3 843.3 143.3 770 220 760C296.7 750 356.7 820 420 800C483.3 780 576.7 695 600 640C623.3 585 533.3 513.3 560 470C586.7 426.7 690 381.7 760 380C830 378.3 920 468.3 980 460C1040 451.7 1103.3 375 1120 330C1136.7 285 1050 225 1080 190C1110 155 1206.7 123.3 1300 120C1393.3 116.7 1583.3 161.7 1640 170" fill="none" stroke="#FF8A3D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="spar-punkt" style="--i:0" cx="600" cy="640" r="11" fill="#141719" stroke="#FF8A3D" stroke-width="4"/>
+<circle class="spar-punkt" style="--i:1" cx="760" cy="380" r="11" fill="#141719" stroke="#FF8A3D" stroke-width="4"/>
+<circle class="spar-punkt" style="--i:2" cx="1120" cy="330" r="11" fill="#141719" stroke="#FF8A3D" stroke-width="4"/>
+<circle class="spar-punkt" style="--i:3" cx="1300" cy="120" r="11" fill="#141719" stroke="#FF8A3D" stroke-width="4"/>
+</svg>

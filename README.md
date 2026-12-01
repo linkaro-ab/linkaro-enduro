@@ -40,6 +40,10 @@ robots.txt            Tillåter genomsökning (noindex sköts i HTML)
 
 GitHub Pages publicerar grenen `main` från rotmappen. Domänen anges i `CNAME`. DNS hanteras i Cloudflare och e-postadressen enduro@linkaro.se hanteras utanför det här repot.
 
+## Egen startsida
+
+`index.html` och `assets/css/enduro.css` är gjorda för just den här webbplatsen och kommer inte från mallen. `skapa.mjs` rör dem inte. Grafiken i `assets/img/` (terrang.svg, spar.svg, drev.svg, glasogon.svg, nyckel.svg, monster.svg) skapas av mallens `verktyg/enduro-grafik.mjs`, som också klistrar in spåret i `index.html`. Kör den före `skapa.mjs`, eftersom Open Graph-bilden använder kartan.
+
 ## Mallen synkas inte automatiskt
 
 Webbplatsen skapades från [linkaro-subsite-template](https://github.com/linkaro-ab/linkaro-subsite-template), tillsammans med linkaro-enduro, linkaro-tech och linkaro-jakt. **Mallen synkas inte automatiskt.** En gemensam ändring (stilmall, sidfot, typsnitt, logotyper, 404-sidan) måste därför göras i mallen och sedan föras över till vart och ett av de tre repona.
